@@ -1,10 +1,18 @@
-# Two-Factor Ergodic Mixing, 3D Floquet Isotropy, and 4D O(4)/2T Wolff Cluster Verification Suite For Emergent Cellular Spacetime
+# Emergent Spacetime Continuum, Relativistic Kinematics, and Horizon Thermodynamics: Verification Suite
 
-**Author:** Dev S. Patel ([ORCID: 0009-0003-1557-244X](https://orcid.org/0009-0003-1557-244X))  
-**Correspondence:** [devspatel@premisehouse.com](mailto:devspatel@premisehouse.com) | [premisehouse.com](https://premisehouse.com)  
-**Preprint Concept DOI:** [doi:10.5281/zenodo.22916868](https://doi.org/10.5281/zenodo.22916868)
+[![Zenodo Concept DOI](https://img.shields.io/badge/Zenodo%20Concept%20DOI-10.5281%2Fzenodo.22916868-blue)](https://doi.org/10.5281/zenodo.22916868)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--1557--244X-A6CE39)](https://orcid.org/0009-0003-1557-244X)
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 
-Symbolic `SymPy` proofs, two-factor ergodic cellular automaton solvers, auto-compiled `gcc -O3` C/Python four-dimensional `O(4)` and discrete 24-cell (`2T`) Wolff cluster Monte Carlo engines, and publication figure pipelines accompanying the preprint *Emergent Spacetime Continuum, Relativistic Kinematics, and Horizon Thermodynamics from Reversible Cellular Networks* (Dev S. Patel, 2026).
+Symbolic `SymPy` proofs, two-factor ergodic cellular automaton solvers, auto-compiled `gcc -O3` C/Python four-dimensional `O(4)` and discrete 24-cell (`2T`) Wolff cluster Monte Carlo engines, and publication figure pipelines accompanying:
+
+> Dev S. Patel, *Emergent Spacetime Continuum, Relativistic Kinematics, and Horizon Thermodynamics from Reversible Cellular Networks*, Zenodo Preprint (2026), [`doi:10.5281/zenodo.22916868`](https://doi.org/10.5281/zenodo.22916868).
+
+---
+
+## Theoretical & Computational Overview
+
+This repository provides end-to-end symbolic and numerical verification for a discrete, number-conserving reversible cellular automaton (NCRCA) spacetime substrate with canonical cellular regularizer scale $l_{\mathrm{cell}} \equiv 2\sqrt{\ln 2}\,l_P \approx 2.6914 \times 10^{-35}\,\mathrm{m}$ ($E_{\mathrm{cell}} \approx 7.332 \times 10^{18}\,\mathrm{GeV}$). It validates: (i) two-factor ergodic non-recurrence combining maximal-length $\mathrm{GF}(2^M)$ boundary automorphisms with 3D parity-symmetric Margolus billiard-ball damage spreading, (ii) exact 3D $L^1$ Floquet Clifford traces, $\mathrm{SO}(3)$ isotropization, and all-order odd LIV cancellation ($\xi_{2n+1} \equiv 0$), and (iii) non-perturbative 4D $O(4)$ and discrete 24-cell ($2T \subset SU(2)$) Wolff cluster helicity-modulus scaling across $\beta_c \approx 0.608$.
 
 ---
 
