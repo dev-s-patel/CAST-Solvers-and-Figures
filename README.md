@@ -32,7 +32,7 @@ CAST-Solvers-and-Figures/
 │   ├── run_floquet_isotropy.py
 │   └── CAST_Floquet_Isotropy.pdf
 └── 03_4D_O4_Wolff_Helicity/
-    ├── run_4d_o4_wolff.py
+    ├── run_wolff_4d_o4.py
     └── CAST_4D_O4_Wolff_Helicity.pdf
 ```
 
