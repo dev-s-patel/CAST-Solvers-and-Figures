@@ -1,92 +1,96 @@
-# Emergent Spacetime Continuum, Relativistic Kinematics, and Horizon Thermodynamics: Verification Suite
+# Emergent Spacetime Continuum, Relativistic Kinematics, and Horizon Thermodynamics from Reversible Cellular Networks: Verification Suite
 
-[![Zenodo Concept DOI](https://img.shields.io/badge/Zenodo%20Concept%20DOI-10.5281%2Fzenodo.22916868-blue)](https://doi.org/10.5281/zenodo.22916868)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--1557--244X-A6CE39)](https://orcid.org/0009-0003-1557-244X)
-![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
+[![Zenodo Concept DOI](https://img.shields.io/badge/Zenodo%20Concept%20DOI-10.5281%2Fzenodo.CAST__CONCEPT__DOI-blue)](https://doi.org/10.5281/zenodo.CAST_CONCEPT_DOI)
+[![Zenodo Software](https://img.shields.io/badge/Zenodo%20Software-10.5281%2Fzenodo.CAST__SOFTWARE__DOI-007ec6)](https://doi.org/10.5281/zenodo.CAST_SOFTWARE_DOI)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--1557--244X-a6ce39)](https://orcid.org/0009-0003-1557-244X)
+[![Python](https://img.shields.io/badge/Python-3.8%2B-3776ab)](https://www.python.org/)
 
-Symbolic `SymPy` proofs, two-factor ergodic cellular automaton solvers, auto-compiled `gcc -O3` C/Python four-dimensional `O(4)` and discrete 24-cell (`2T`) Wolff cluster Monte Carlo engines, and publication figure pipelines accompanying:
+Numerical solvers, symbolic Clifford-algebra verifiers, 3D Margolus cellular automaton engines, 4D $O(4)/2T$ Wolff cluster Monte Carlo simulations, and publication figure scripts accompanying:
 
-> Dev S. Patel, *Emergent Spacetime Continuum, Relativistic Kinematics, and Horizon Thermodynamics from Reversible Cellular Networks*, Zenodo Preprint (2026), [`doi:10.5281/zenodo.22916868`](https://doi.org/10.5281/zenodo.22916868).
-
----
-
-## Theoretical & Computational Overview
-
-This repository provides end-to-end symbolic and numerical verification for a discrete, number-conserving reversible cellular automaton (NCRCA) spacetime substrate with canonical cellular regularizer scale $l_{\mathrm{cell}} \equiv 2\sqrt{\ln 2}\,l_P \approx 2.6914 \times 10^{-35}\,\mathrm{m}$ ($E_{\mathrm{cell}} \approx 7.332 \times 10^{18}\,\mathrm{GeV}$). It validates: (i) two-factor ergodic non-recurrence combining maximal-length $\mathrm{GF}(2^M)$ boundary automorphisms with 3D parity-symmetric Margolus billiard-ball damage spreading, (ii) exact 3D $L^1$ Floquet Clifford traces, $\mathrm{SO}(3)$ isotropization, and all-order odd LIV cancellation ($\xi_{2n+1} \equiv 0$), and (iii) non-perturbative 4D $O(4)$ and discrete 24-cell ($2T \subset SU(2)$) Wolff cluster helicity-modulus scaling across $\beta_c \approx 0.608$.
+> Dev S. Patel, *Emergent Spacetime Continuum, Relativistic Kinematics, and Horizon Thermodynamics from Reversible Cellular Networks*, Zenodo Preprint (2026). DOI: `10.5281/zenodo.CAST_CONCEPT_DOI`.
 
 ---
 
-## Repository Structure
+## 1. Theoretical & Phenomenological Overview
+
+This repository verifies the microscopic cellular spacetime architecture in which continuous semi-Riemannian geometry, birefringence-free relativistic kinematics, Jacobson horizon gravity, and infrared $O(4)$ chiral-frame stiffness emerge from a reversible discrete substrate at the Cauchy–Crofton regularizer scale $l_{\mathrm{cell}} = \sqrt{6\ln 2}\,l_P \approx 3.2961 \times 10^{-35}\,\mathrm{m}$ ($E_{\mathrm{cell}} \approx 5.9867 \times 10^{18}\,\mathrm{GeV}$):
+
+* **Two-Factor Skew-Product Ergodicity:** Combines a strictly nearest-neighbor ($r=1$) tridiagonal Rule 90/150 Linear Hybrid Cellular Automaton (LHCA) boundary clock ($T_{\partial\mathcal{L}} \sim C_P$, maximal period $P_{\max} = 2^M - 1$, $T_{\mathrm{rec}} \approx 10^{1.023 \times 10^{122}}\,\mathrm{s}$) with a bijective, Hamming-weight-conserving, parity-commuting 3D $2\times 2\times 2$ Margolus billiard-ball rule exhibiting bulk chaos ($\lambda_{\mathrm{bulk}} \in [0.4337, 0.9882]\,\mathrm{tick}^{-1}$).
+* **Exact 256-State Sublattice Parity Involution:** Exhaustively verifies $N_{\mathrm{even}}(\mathbb{U}_{\mathcal{B}}(c)) \equiv N_{\mathrm{even}}(c) + \mathrm{wt}(c) \pmod 2$ across all 256 block states, establishing a gapless Period-2 quotient cycle ($\tilde{\mathbb{T}} = \sigma_x$) at arbitrary bulk filling $\rho$ for odd $N_{\mathrm{tot}}$, reconciled with Bennett–Landauer entropy monotonicity under reversible SWAP-to-reservoir resets.
+* **Birefringence-Free 2-Tick Palindromic Strang Dirac QCA:** Symbolically verifies that all 11 grade-2, grade-3, and grade-4 Clifford commutators vanish identically in $\hat{U}_{\mathrm{sym}}^{(2)}(\mathbf{k})$, yielding exact eigenstate dispersion $\cos(2E\tau_{\mathrm{exec}}/\hbar) = \cos(2\theta)\prod_{j=1}^3 \cos(2k_j l_{\mathrm{cell}})$ with zero linear $\mathcal{O}(l_{\mathrm{cell}})$ chiral birefringence and parity-protected $\mathcal{O}(l_{\mathrm{cell}}^2)$ LHAASO bounds.
+* **4D $O(4)$ / 24-Cell ($2T$) $W(F_4)$ Restoration:** Non-perturbative 4D Wolff cluster Monte Carlo simulations ($L \in \{6, 8, 10, 12, 16\}$) confirming statistical agreement of the helicity modulus $\Upsilon(\beta_{\mathrm{lat}})$ between continuous $O(4)$ and exact $W(F_4)$-closed $2T \subset SU(2)$ spins across $\beta_{\mathrm{lat}} \in [0.600, 0.650]$, unifying $O(4)$ chiral-frame restoration with 4D FCHC lattice-gas hydrodynamic isotropy.
+
+---
+
+## 2. Repository Directory Structure
 
 ```text
 CAST-Solvers-and-Figures/
-|-- 01_Ergodic_2FA_Mixing/
-|   |-- run_ergodic_2fa.py
-|   `-- CAST_Ergodic_2FA.pdf
-|-- 02_Floquet_Dispersion_Isotropy/
-|   |-- run_floquet_isotropy.py
-|   `-- CAST_Floquet_Isotropy.pdf
-|-- 03_4D_O4_Wolff_Helicity/
-|   |-- run_wolff_4d_o4.py
-|   |-- wolff_4d_o4_results.json
-|   |-- wolff_4d_24cell_results.json
-|   `-- CAST_Wolff_Helicity.pdf
-`-- README.md
+├── 01_Ergodic_2FA_Mixing/
+│   ├── run_ergodic_2fa.py
+│   └── CAST_Ergodic_2FA.pdf
+├── 02_Floquet_Dispersion_Isotropy/
+│   ├── run_floquet_isotropy.py
+│   └── CAST_Floquet_Isotropy.pdf
+└── 03_4D_O4_Wolff_Helicity/
+    ├── run_4d_o4_wolff.py
+    └── CAST_4D_O4_Wolff_Helicity.pdf
 ```
 
 ---
 
-## Included Modules & Key Benchmarks
+## 3. Key Quantitative Verification Benchmarks
 
-### 1. `01_Ergodic_2FA_Mixing/`
-Verifies the two-factor ergodic non-recurrence mechanism:
-* **Factor 1 (Galois Boundary Lock):** Exhaustive `GF(2^16)` LFSR period check (`P_max = 65535`), Golomb balance (`32768` ones, `32767` zeros), two-level autocorrelation (`max |R(lag)| = 1.53e-5`), and 8-bit Weyl sliding-window phase equidistribution (max bin deviation `0.0002`).
-* **Factor 2 (3D Bulk Chaotic Mixing):** Exhaustive 256-state algebraic verification of the 3D `2 x 2 x 2` Margolus billiard-ball lookup table (bijectivity, bit-number conservation, `O_h` isotropy, and parity commutativity `[U_B, P_B] = 0`), plus `L = 24` Derrida damage-spreading benchmarks across `rho in [0.05, 0.50]` confirming positive bulk Lyapunov exponents `lambda_bulk in [0.4337, 0.9882] tick^-1` and exact saturation to `2*rho*(1 - rho)`.
-* **Output:** `CAST_Ergodic_2FA.pdf`.
-
-### 2. `02_Floquet_Dispersion_Isotropy/`
-Symbolic and numerical verification of relativistic kinematics and Lorentz invariance recovery:
-* Exact `SymPy` proof of the 3D `L^1` sequential Floquet Clifford trace `(1/4) Tr[U_3(k)] = cos(theta) cos(k_x) cos(k_y) cos(k_z)` across all 16 Clifford monomials.
-* Exact symbolic `S^2` solid-angle isotropization `<n_x^4 + n_y^4 + n_z^4> = 3/5`.
-* Parity-protected quartic LIV velocity shift at LHAASO `1.4 PeV` (`delta_v / c = 3.038e-27 << 1e-18`) for `E_cell = 7.332e18 GeV`.
-* **Output:** `CAST_Floquet_Isotropy.pdf`.
-
-### 3. `03_4D_O4_Wolff_Helicity/`
-Unified `gcc -O3` C/Python Wolff single-cluster Monte Carlo suite bridging discrete `2T` frame orientations to continuous `O(4)` stiffness:
-* **Continuous 4D `O(4)` Scan (`L in {6, 8, 10, 12, 16}`):** Measures jackknife helicity modulus `Upsilon(beta_lat) = F_lat^2` and finite-size scaling crossing `L^2 Upsilon` near `beta_c ≈ 0.608`, converging to `Upsilon(0.720) = 0.1826(17)` at `L = 16`.
-* **Discrete 24-Cell (`2T`) Universality Check (`L in {12, 16}`):** Uses exact `W(F_4)` root-hyperplane reflections (24 reflection planes, zero floating-point drift), confirming statistical agreement with `O(4)` across the continuum scaling window `beta_lat in [0.600, 0.650]` (`|z| <= 1.50 sigma` at `L = 16`) and the expected high-`beta` discrete-subgroup freezing crossover for `beta_lat >= 0.680` (`Upsilon_2T(0.720) = 0.2001(14)`, `+7.89 sigma`).
-* **Outputs:** `wolff_4d_o4_results.json`, `wolff_4d_24cell_results.json`, `CAST_Wolff_Helicity.pdf`.
+* **Factor 1 — 16-Bit Local Tridiagonal Rule 90/150 LHCA (Rule 150 at $\{1, 3, 5\}$):**
+  * Maximal period: $P_{\max} = 65{,}535$ ($\det T = 1 \pmod 2$)
+  * Golomb balance: $32{,}768$ ones / $32{,}767$ zeros
+  * Autocorrelation error: $\max |R(\tau) + 1/P_{\max}| = 0.000 \times 10^0$
+  * 16-bin Haar uniformity deviation: $1.4 \times 10^{-5}$ ($< 0.02\%$)
+* **Factor 2 — 3D Margolus LUT & Derrida Spreading ($L = 24$, 12 trials, 60 ticks):**
+  * Bijectivity, Hamming conservation, $O_h$ isotropy, $[\mathbb{U}_{\mathcal{B}}, \mathcal{P}_{\mathcal{B}}] = 0$, and Lemma 3.1 (256/256 states): **PASS**
+  * Theorem 3.3 chaotic global Period-2 parity ($L=8$, $\rho \approx 0.30$, odd $N_{\mathrm{tot}}$): `[1, 0, 1, 0, 1, 0, 1, 0, 1, 0]` (**PASS**)
+  * Bulk Lyapunov exponents: $\lambda_{\mathrm{bulk}}(\rho) = 0.4337$ ($\rho=0.05$) to $0.9882\,\mathrm{tick}^{-1}$ ($\rho=0.20$), saturating to $2\rho(1-\rho)$
+* **2-Tick Palindromic Strang Dirac Walk & LHAASO $1.4\,\mathrm{PeV}$ Bounds ($E_{\mathrm{cell}} = 5.9867 \times 10^{18}\,\mathrm{GeV}$):**
+  * All 11 grade-2/3/4 Clifford commutators: **IDENTICALLY ZERO**
+  * Max eigenstate deviation from $\cos(2E\tau_{\mathrm{exec}}/\hbar)$: $1.110 \times 10^{-16}$ (zero linear birefringence)
+  * Solid-angle isotropy average $\langle \sum n_j^4 \rangle_{\mathbb{S}^2} = 3/5$ (exact)
+  * LHAASO $1.4\,\mathrm{PeV}$ velocity anisotropy: $|\delta v/c|_{\mathrm{scalar}} = 4.557 \times 10^{-27}$, $|\delta v/c|_{\mathrm{Dirac}[111]} = 3.646 \times 10^{-26}$
+* **4D $O(4)$ vs. 24-Cell $2T$ Wolff Cluster Monte Carlo ($L \in \{6, 8, 10, 12, 16\}$):**
+  * Critical coupling: $\beta_c \approx 0.608$ (consistent with Lüscher–Weisz $4\mathrm{D}$ $O(4)$)
+  * Continuum scaling window: statistically indistinguishable $\Upsilon(\beta_{\mathrm{lat}})$ on $\beta_{\mathrm{lat}} \in [0.600, 0.650]$; discrete-subgroup freezing at $\beta_{\mathrm{lat}} \ge 0.680$
 
 ---
 
-## Requirements & Reproduction
+## 4. Quick Reproduction Commands
 
-* Python 3 with `numpy`, `sympy`, and `matplotlib`
-* GCC (`gcc` with `-O3 -march=native` support on Linux/WSL)
-
-From the repository root, reproduce all symbolic proofs, numerical benchmarks, and publication figures via:
+Requires Python 3.8+ with `numpy`, `sympy`, and `matplotlib`.
 
 ```bash
-cd 01_Ergodic_2FA_Mixing && python3 run_ergodic_2fa.py
-cd ../02_Floquet_Dispersion_Isotropy && python3 run_floquet_isotropy.py
-cd ../03_4D_O4_Wolff_Helicity && python3 run_wolff_4d_o4.py
-```
+# 1. Local Tridiagonal LHCA, Exact 256-State Parity Involution & 3D Margolus Derrida Mixing
+cd 01_Ergodic_2FA_Mixing
+python3 run_ergodic_2fa.py
 
-*(In `03_4D_O4_Wolff_Helicity`, passing `--use-cached-o4` reuses `wolff_4d_o4_results.json` and executes only the discrete `2T` universality check and figure regeneration.)*
+# 2. Symbolic 2-Tick Palindromic Strang Walk, Solid-Angle Isotropy & LHAASO Bounds
+cd ../02_Floquet_Dispersion_Isotropy
+python3 run_floquet_isotropy.py
+
+# 3. 4D O(4) vs. 24-Cell (2T) Wolff Cluster Monte Carlo Helicity Modulus
+cd ../03_4D_O4_Wolff_Helicity
+python3 run_4d_o4_wolff.py
+```
 
 ---
 
-## Citation
-
-If you use this verification suite or its numerical benchmarks, please cite the accompanying preprint:
+## 5. Citation
 
 ```bibtex
 @misc{patel2026cast,
-  author       = {Patel, Dev S.},
-  title        = {Emergent Spacetime Continuum, Relativistic Kinematics, and Horizon Thermodynamics from Reversible Cellular Networks},
-  year         = {2026},
-  publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.22916868},
-  url          = {[https://doi.org/10.5281/zenodo.22916868](https://doi.org/10.5281/zenodo.22916868)}
+  author    = {Patel, Dev S.},
+  title     = {{Emergent Spacetime Continuum, Relativistic Kinematics, and Horizon Thermodynamics from Reversible Cellular Networks}},
+  year      = {2026},
+  month     = {dec},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.CAST_CONCEPT_DOI},
+  url       = {[https://doi.org/10.5281/zenodo.CAST_CONCEPT_DOI](https://doi.org/10.5281/zenodo.CAST_CONCEPT_DOI)}
 }
 ```
