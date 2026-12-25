@@ -6,7 +6,7 @@
 
 Numerical solvers, symbolic Clifford-algebra verifiers, 3D Margolus cellular automaton engines, 4D $O(4)/2T$ Wolff cluster Monte Carlo simulations, and publication figure scripts accompanying:
 
-> Dev S. Patel, *Emergent Spacetime Continuum, Relativistic Kinematics, and Horizon Thermodynamics from Reversible Cellular Networks*, Zenodo Preprint (2026). DOI: `10.5281/zenodo.CAST_CONCEPT_DOI`.
+> Dev S. Patel, *Emergent Spacetime Continuum, Relativistic Kinematics, and Horizon Thermodynamics from Reversible Cellular Networks*, Zenodo Preprint (2026). DOI: `10.5281/zenodo.22916868`.
 
 ---
 
@@ -90,6 +90,6 @@ python3 run_4d_o4_wolff.py
   month     = {dec},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.CAST_CONCEPT_DOI},
-  url       = {[https://doi.org/10.5281/zenodo.CAST_CONCEPT_DOI](https://doi.org/10.5281/zenodo.CAST_CONCEPT_DOI)}
+  url       = {[https://doi.org/10.5281/zenodo.22916868](https://doi.org/10.5281/zenodo.22916868)}
 }
 ```
