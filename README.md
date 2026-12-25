@@ -1,7 +1,6 @@
 # Emergent Spacetime Continuum, Relativistic Kinematics, and Horizon Thermodynamics from Reversible Cellular Networks: Verification Suite
 
-[![Zenodo Concept DOI](https://img.shields.io/badge/Zenodo%20Concept%20DOI-10.5281%2Fzenodo.CAST__CONCEPT__DOI-blue)](https://doi.org/10.5281/zenodo.CAST_CONCEPT_DOI)
-[![Zenodo Software](https://img.shields.io/badge/Zenodo%20Software-10.5281%2Fzenodo.CAST__SOFTWARE__DOI-007ec6)](https://doi.org/10.5281/zenodo.CAST_SOFTWARE_DOI)
+[![Zenodo Concept DOI](https://img.shields.io/badge/Zenodo%20Concept%20DOI-10.5281%2Fzenodo.22916868-blue)](https://doi.org/10.5281/zenodo.22916868)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--1557--244X-a6ce39)](https://orcid.org/0009-0003-1557-244X)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-3776ab)](https://www.python.org/)
 
