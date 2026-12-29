@@ -55,8 +55,8 @@ CAST-Solvers-and-Figures/
   * Autocorrelation error: $`\max |R(\tau) + 1/P_{\max}| = 0.000 \times 10^0`$
   * 16-bin Haar uniformity deviation: $`1.4 \times 10^{-5}`$ ($`< 0.02\%`$)
 * **Factor 2 — 3D Margolus LUT & Derrida Spreading ($`L = 24`$, 12 trials, 60 ticks):**
-  * Bijectivity, Hamming conservation, $`O_h`$ isotropy, $`[\mathbb{U}_{\mathcal{B}}, \mathcal{P}_{\mathcal{B}}] = 0`$, and sublattice parity identity (256/256 states): **PASS**
-  * Chaotic global Period-2 parity ($`L = 8`$, $`\rho \approx 0.30`$, odd $`N_{\mathrm{tot}}`$): `[1, 0, 1, 0, 1, 0, 1, 0, 1, 0]` (**PASS**)
+  * Bijectivity, Hamming conservation, $`O_h`$ isotropy, $`[\mathbb{U}_{\mathcal{B}}, \mathcal{P}_{\mathcal{B}}] = 0`$, and sublattice parity identity (Lemma 3.1, 256/256 states): **PASS**
+  * Theorem 3.3 chaotic global Period-2 parity ($`L = 8`$, $`\rho \approx 0.30`$, odd $`N_{\mathrm{tot}}`$): `[1, 0, 1, 0, 1, 0, 1, 0, 1, 0]` (**PASS**)
   * Bulk Lyapunov exponents: $`\lambda_{\mathrm{bulk}}(\rho) = 0.4337`$ ($`\rho = 0.05`$) to $`0.9882\,\mathrm{tick}^{-1}`$ ($`\rho = 0.20`$), saturating to $`2\rho(1 - \rho)`$
 * **2-Tick Palindromic Strang Dirac Walk & LHAASO $`1.4\,\mathrm{PeV}`$ Bounds ($`E_{\mathrm{cell}} = 5.9867 \times 10^{18}\,\mathrm{GeV}`$):**
   * All 11 grade-2/3/4 Clifford commutators: **IDENTICALLY ZERO**
