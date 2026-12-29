@@ -444,7 +444,7 @@ def make_combined_figure(o4_data, t2_data):
     ax1.axvline(0.6082, color="#16324f", ls=":", lw=1.4, label=r"$\beta_c \approx 0.6082$")
     ax1.set_xlabel(r"Lattice Coupling $\beta_{\mathrm{lat}}$")
     ax1.set_ylabel(r"Helicity Modulus $\Upsilon(\beta_{\mathrm{lat}}) = F_{\mathrm{lat}}^2$")
-    ax1.set_title(r"(a) Continuous $O(4)$ vs.\ Discrete 24-Cell ($2T$) Stiffness", pad=10)
+    ax1.set_title(r"(a) Continuous $O(4)$ vs. Discrete 24-Cell ($2T$) Stiffness", pad=10)
     ax1.grid(True, ls="--", alpha=0.35)
     ax1.legend(loc="upper left", framealpha=0.95)
 
